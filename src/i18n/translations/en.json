@@ -37,10 +37,14 @@
   "home": {
     "greeting": "Hello, I'm Pedro Longle",
     "title": "Software Engineer",
-    "description": "Passionate about creating elegant solutions to complex problems. With years of experience in full-stack development, I help businesses bring their ideas to life.",
+    "description": "Passionate about creating elegant solutions to complex problems. With years of experience in full-stack development and modern AI-assisted workflows, I help businesses bring their ideas to life faster and more efficiently.",
     "heroImageAlt": "Software Engineer",
     "skills": {
       "title": "My Skills",
+      "aiDriven": {
+        "title": "AI-Driven Development",
+        "description": "Leveraging Claude Code and Cursor for intelligent code generation, automated architecture design, and accelerated delivery with AI-assisted workflows."
+      },
       "backendDevelopment": {
         "title": "Backend Development",
         "description": "Designing and implementing robust, scalable backend systems using modern technologies."
@@ -487,8 +491,8 @@
   "about": {
     "title": "About Me",
     "heroImageAlt": "Pedro Longle - Software Engineer",
-    "introduction": "I'm a software engineer with over 3 years of experience in building web applications and software solutions. With expertise in both frontend and backend development, I deliver end-to-end solutions that help businesses achieve their goals.",
-    "mission": "My mission is to create intuitive, efficient, and scalable software that makes a positive impact. I believe in clean code, user-centered design, and continuous learning to stay at the forefront of technology.",
+    "introduction": "I'm a software engineer with over 3 years of experience in building web applications and software solutions. With expertise in both frontend and backend development, and leveraging modern AI-assisted tools to enhance productivity, I deliver end-to-end solutions that help businesses achieve their goals.",
+    "mission": "My mission is to create intuitive, efficient, and scalable software that makes a positive impact. I believe in clean code, user-centered design, continuous learning, and adopting innovative tools that optimize development workflows and software quality.",
     "education": {
       "title": "Education",
       "degree1": "Bachelor's Degree in Computer Engineering",
@@ -548,14 +552,16 @@
         "title": "Full Stack Software Engineer",
         "company": "Procimo Tech, Lda",
         "link": "https://www.linkedin.com/company/procimo",
-        "period": "August 2023 - Present",
-        "description": "Leading two projects:",
-        "descriptionBullet1": "An Intranet platform project that encompasses web application solutions (front-office & back-office) and backend. The project was successfully completed, achieving the proposed objectives.",
-        "descriptionBullet2": "A climate emissions management project that encompasses solutions for a web application (back-office) and backend. The project is currently ongoing, with ambitious goals to reduce environmental impact.",
-        "bullet1": "Managed multiple tickets on the Jira platform using Agile methodologies, prioritizing and resolving issues effectively to ensure smooth project execution and deadline compliance",
-        "bullet2": "Resolved critical issues in production by applying analytical skills to identify root causes and implementing effective solutions, minimizing downtime and ensuring business continuity",
-        "bullet3": "Successfully planned and executed projects, facilitating stakeholder meetings, creating action plans, and defining architectures and solutions, meeting stakeholder expectations and minimizing risks",
-        "bullet4": "Created comprehensive process and product documentation, enabling team members to easily understand and follow processes, improving overall efficiency and productivity"
+        "period": "August 2023 - January 2026",
+        "description": "Led two major projects:",
+        "descriptionBullet1": "Intranet Platform: Delivered and maintained a complete web application ecosystem (front-office, back-office, and backend) using React for the frontend and Node.js with TypeScript for the backend, integrated with Google Cloud services (Authentication, Firestore, Cloud Functions).",
+        "descriptionBullet2": "Climate Emissions Management Platform: Led the development of a React, Node.js, and TypeScript solution on Google Cloud, enabling data-driven sustainability tracking and emission reduction analysis.",
+        "bullet1": "Specialized in AI-driven development and Claude Code / Cursor-powered workflows, applying automation, intelligent code generation, and AI-assisted architecture design to optimize delivery speed and software quality across the entire software development lifecycle",
+        "bullet2": "Delivered an end-to-end data visualization platform for a university, featuring an Express (Node.js) API, a Next.js (TypeScript) frontend, and a PostgreSQL database, enabling intuitive analytics and real-time insights",
+        "bullet3": "Managed multiple Jira tickets using Agile methodologies, effectively prioritizing tasks to maintain smooth project execution and meet tight deadlines",
+        "bullet4": "Resolved critical production issues through rigorous root cause analysis and implementation of robust, long-term solutions, minimizing downtime and ensuring business continuity",
+        "bullet5": "Planned and executed complex projects end-to-end - facilitating stakeholder meetings, defining technical architectures, and delivering results aligned with business objectives while mitigating risks",
+        "bullet6": "Produced comprehensive process and product documentation, improving team efficiency, onboarding, and cross-functional collaboration"
       },
       "job2": {
         "title": "Junior Software Developer (Internship)",
@@ -655,6 +661,15 @@
         "imageAlt": "IBM Generative AI Essentials for Software Developers Specialization Certificate",
         "credlyLink": "https://www.credly.com/badges/75378456-3537-41d4-a13b-7a0df86fe801/public_url",
         "verify": "Verify on Credly"
+      },
+      "cert8": {
+        "title": "Anthropic - Claude Code in Action",
+        "issuer": "Anthropic",
+        "issuerLink": "https://www.anthropic.com/",
+        "date": "March 2026",
+        "imageAlt": "Anthropic Claude Code in Action Certificate",
+        "credlyLink": "https://verify.skilljar.com/c/8n72stkbzzj3",
+        "verify": "Verify Certificate"
       }
     }
   },

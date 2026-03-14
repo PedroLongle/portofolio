@@ -47,7 +47,7 @@ export default function PortfolioProjectPage() {
             </div>
             <div className="w-full">
               <Image 
-                src="/projects/portofolio/mockup.svg" 
+                src="/projects/portofolio/mockup.png" 
                 alt={t('imageAlt')}
                 width={700}
                 height={1000}

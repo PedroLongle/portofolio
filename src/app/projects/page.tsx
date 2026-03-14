@@ -127,7 +127,7 @@ export default function ProjectsPage() {
           <ProjectCard 
            title={t("portofolio.title")}
            description={t("portofolio.description.short")}
-            image={`/projects/portofolio/thumb.svg`}
+            image={`/projects/portofolio/thumb.png`}
             link="/projects/portofolio"
           />
         </div>

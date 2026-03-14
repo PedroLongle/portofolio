@@ -4,6 +4,7 @@ import "./globals.css";
 import { ThemeProvider } from "@/components/theme-provider";
 import Footer from "@/components/layout/footer";
 import { CursorTrail } from "@/components/layout/cursor-trail";
+import { PremiumParticles } from "@/components/layout/premium-particles";
 import { I18nProvider } from "@/i18n/provider";
 import { defaultLocale } from "@/i18n/config";
 import Header from "@/components/layout/header";
@@ -46,8 +47,9 @@ export default function RootLayout({
               enableSystem={false}
               disableTransitionOnChange
             >
+              <PremiumParticles />
               <Header />
-              <main className="flex-grow">
+              <main className="flex-grow relative z-10">
                 {children}
               </main>
               <Footer />

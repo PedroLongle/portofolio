@@ -37,10 +37,14 @@
   "home": {
     "greeting": "Hola, soy Pedro Longle",
     "title": "Ingeniero de Software",
-    "description": "Apasionado por crear soluciones elegantes para problemas complejos. Con años de experiencia en desarrollo full-stack, ayudo a las empresas a dar vida a sus ideas.",
+    "description": "Apasionado por crear soluciones elegantes para problemas complejos. Con años de experiencia en desarrollo full-stack y flujos de trabajo modernos asistidos por IA, ayudo a las empresas a dar vida a sus ideas de forma más rápida y eficiente.",
     "heroImageAlt": "Ingeniero de Software",
     "skills": {
       "title": "Mis Habilidades",
+      "aiDriven": {
+        "title": "Desarrollo Impulsado por IA",
+        "description": "Aprovechando Claude Code y Cursor para generación inteligente de código, diseño automatizado de arquitectura y entrega acelerada con flujos de trabajo asistidos por IA."
+      },
       "backendDevelopment": {
         "title": "Desarrollo Backend",
         "description": "Diseñar e implementar sistemas backend robustos y escalables utilizando tecnologías modernas."
@@ -487,8 +491,8 @@
   "about": {
     "title": "Sobre Mí",
     "heroImageAlt": "Pedro Longle - Ingeniero de Software",
-    "introduction": "Soy un ingeniero de software con más de 3 años de experiencia en la construcción de aplicaciones web y soluciones de software. Con experiencia tanto en desarrollo frontend como backend, entrego soluciones de extremo a extremo que ayudan a las empresas a lograr sus objetivos.",
-    "mission": "Mi misión es crear software intuitivo, eficiente y escalable que tenga un impacto positivo. Creo en el código limpio, el diseño centrado en el usuario y el aprendizaje continuo para estar a la vanguardia de la tecnología.",
+    "introduction": "Soy un ingeniero de software con más de 3 años de experiencia en la construcción de aplicaciones web y soluciones de software. Con experiencia tanto en desarrollo frontend como backend, y aprovechando herramientas modernas asistidas por IA para mejorar la productividad, entrego soluciones de extremo a extremo que ayudan a las empresas a lograr sus objetivos.",
+    "mission": "Mi misión es crear software intuitivo, eficiente y escalable que tenga un impacto positivo. Creo en el código limpio, el diseño centrado en el usuario, el aprendizaje continuo y la adopción de herramientas innovadoras que optimizan los flujos de trabajo de desarrollo y la calidad del software.",
     "education": {
       "title": "Educación",
       "degree1": "Licenciatura en Ingeniería Informática",
@@ -548,14 +552,16 @@
         "title": "Ingeniero de Software Full Stack",
         "company": "Procimo Tech, Lda",
         "link": "https://www.linkedin.com/company/procimo",
-        "period": "Agosto 2023 - Presente",
-        "description": "Liderando dos proyectos:",
-        "descriptionBullet1": "Un proyecto de plataforma Intranet que abarca soluciones de aplicaciones web (front-office y back-office) y backend. El proyecto se completó con éxito, logrando los objetivos propuestos.",
-        "descriptionBullet2": "Un proyecto de gestión de emisiones climáticas que abarca soluciones para una aplicación web (back-office) y backend. El proyecto está actualmente en curso, con objetivos ambiciosos para reducir el impacto ambiental.",
-        "bullet1": "Gestioné múltiples tickets en la plataforma Jira utilizando metodologías Agile, priorizando y resolviendo problemas de manera efectiva para garantizar una ejecución fluida del proyecto y el cumplimiento de los plazos",
-        "bullet2": "Resolví problemas críticos en producción aplicando habilidades analíticas para identificar causas raíz e implementando soluciones efectivas, minimizando el tiempo de inactividad y asegurando la continuidad del negocio",
-        "bullet3": "Planifiqué y ejecuté proyectos con éxito, facilitando reuniones con stakeholders, creando planes de acción y definiendo arquitecturas y soluciones, cumpliendo las expectativas de los stakeholders y minimizando riesgos",
-        "bullet4": "Creé documentación completa de procesos y productos, permitiendo a los miembros del equipo entender y seguir fácilmente los procesos, mejorando la eficiencia y productividad general"
+        "period": "Agosto 2023 - Enero 2026",
+        "description": "Lideré dos proyectos principales:",
+        "descriptionBullet1": "Plataforma Intranet: Entrega y mantenimiento de un ecosistema completo de aplicaciones web (front-office, back-office y backend) usando React en el frontend y Node.js con TypeScript en el backend, integrado con servicios de Google Cloud (Authentication, Firestore, Cloud Functions).",
+        "descriptionBullet2": "Plataforma de Gestión de Emisiones Climáticas: Lideré el desarrollo de una solución React, Node.js y TypeScript en Google Cloud, permitiendo seguimiento de sostenibilidad basado en datos y análisis de reducción de emisiones.",
+        "bullet1": "Especialización en desarrollo impulsado por IA y flujos de trabajo potenciados por Claude Code / Cursor: automatización, generación inteligente de código y diseño de arquitectura asistido por IA para optimizar la velocidad de entrega y la calidad del software a lo largo de todo el ciclo de desarrollo de software",
+        "bullet2": "Entrega de una plataforma de visualización de datos end-to-end para una universidad, con API Express, frontend Next.js y base de datos PostgreSQL, permitiendo análisis intuitivos e insights en tiempo real",
+        "bullet3": "Gestión de múltiples tickets en la plataforma Jira utilizando metodologías Agile, priorizando tareas de manera efectiva para mantener una ejecución fluida del proyecto y cumplir con plazos ajustados",
+        "bullet4": "Resolución de problemas críticos en producción mediante análisis riguroso de causas raíz e implementación de soluciones robustas y a largo plazo, minimizando tiempos de inactividad",
+        "bullet5": "Planificación y ejecución de proyectos complejos de extremo a extremo - facilitación de reuniones con stakeholders, definición de arquitecturas técnicas, reglas/objetivos de negocio, mitigación de riesgos",
+        "bullet6": "Producción de documentación integral de procesos y productos, contribuyendo a una mejor eficiencia del equipo, incorporación y colaboración interfuncional"
       },
       "job2": {
         "title": "Desarrollador de Software Junior (Prácticas)",
@@ -655,6 +661,15 @@
         "imageAlt": "Certificado de Especialización de IBM en Fundamentos de IA Generativa para Desarrolladores de Software",
         "credlyLink": "https://www.credly.com/badges/75378456-3537-41d4-a13b-7a0df86fe801/public_url",
         "verify": "Verificar en Credly"
+      },
+      "cert8": {
+        "title": "Anthropic - Claude Code in Action",
+        "issuer": "Anthropic",
+        "issuerLink": "https://www.anthropic.com/",
+        "date": "Marzo 2026",
+        "imageAlt": "Certificado Anthropic Claude Code in Action",
+        "credlyLink": "https://verify.skilljar.com/c/8n72stkbzzj3",
+        "verify": "Verificar Certificado"
       }
     }
   },

@@ -14,17 +14,19 @@ export default function AboutPage() {
       <div className="container">
         {/* Hero Section */}
         <div className="flex flex-col lg:flex-row items-center gap-8 lg:gap-32 mb-12 lg:mb-20 mt-6 lg:mt-12">
-          <div className="w-full lg:w-2/5 max-w-sm mx-auto lg:mx-0">
-            <div className="relative w-full h-0" style={{ paddingBottom: '100%' }}>
-              <Image 
-                src="/illustrations/coding.svg" 
-                alt={t('heroImageAlt')}
-                fill
-                className="rounded-xl object-cover"
-                sizes="(max-width: 768px) 100vw, 40vw"
-                style={{ objectPosition: 'center top' }}
-                priority
-              />
+          <div className="w-full lg:w-2/5 max-w-sm mx-auto lg:mx-0 flex justify-center">
+            <div className="relative w-64 h-64 md:w-80 md:h-80">
+              <div className="absolute inset-0 bg-gradient-to-tr from-primary/30 via-primary/10 to-transparent rounded-full blur-2xl"></div>
+              <div className="relative w-full h-full">
+                <Image
+                  src="/hero.jpeg"
+                  alt={t('heroImageAlt')}
+                  width={320}
+                  height={320}
+                  className="w-full h-full rounded-full object-cover shadow-2xl ring-4 ring-[#dc2626]/30 hover:ring-[#dc2626]/50 transition-all duration-300"
+                  priority
+                />
+              </div>
             </div>
           </div>
           <div className="w-full space-y-4 lg:space-y-6 mt-8 lg:mt-0">
@@ -126,6 +128,8 @@ export default function AboutPage() {
                   <li>{t('experience.job1.bullet2')}.</li>
                   <li>{t('experience.job1.bullet3')}.</li>
                   <li>{t('experience.job1.bullet4')}.</li>
+                  <li>{t('experience.job1.bullet5')}.</li>
+                  <li>{t('experience.job1.bullet6')}.</li>
                 </ul>
               </div>
             </div>
@@ -236,6 +240,54 @@ export default function AboutPage() {
         <div className="mb-12 lg:mb-20">
           <h2 className="text-2xl lg:text-3xl font-bold mb-4">{t('certifications.title')}</h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3 justify-items-start">
+
+            {/* Certificate 8 - March 2026 */}
+            <div className="bg-card rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-shadow max-w-xs">
+              <div className="relative h-64 bg-muted overflow-hidden group">
+                <Link
+                  href={t('certifications.cert8.credlyLink')}
+                  target="_blank"
+                  className="block w-full h-full"
+                >
+                  <div className="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center z-10">
+                    <span className="text-white font-medium bg-primary/80 px-3 py-1 rounded-md">
+                      {t('certifications.cert8.verify')}
+                    </span>
+                  </div>
+                  <Image
+                    src="/certificates/claude-code-in-action.jpeg"
+                    alt={t('certifications.cert8.imageAlt')}
+                    width={250}
+                    height={150}
+                    className="object-cover transition-transform duration-300 group-hover:scale-110"
+                  />
+                </Link>
+              </div>
+              <div className="p-4">
+                <h3 className="font-bold text-lg mb-1">{t('certifications.cert8.title')}</h3>
+                <div className="flex items-center mb-2">
+                  <span className="text-sm text-muted-foreground mr-1">{t('certifications.issuedBy')}:</span>
+                  <Link
+                    href={t('certifications.cert8.issuerLink')}
+                    className="text-sm text-muted-foreground hover:text-primary"
+                    isExternal
+                  >
+                    {t('certifications.cert8.issuer')}
+                  </Link>
+                </div>
+                <div className="flex flex-row items-center mb-4 gap-1">
+                  <Calendar className="w-4 h-4 mr-1" />
+                  <p className="text-sm text-muted-foreground">{t('certifications.cert8.date')}</p>
+                </div>
+                <Link
+                  href={t('certifications.cert8.credlyLink')}
+                  isExternal
+                  className="inline-flex items-center text-sm font-medium text-primary hover:underline"
+                >
+                  {t('certifications.cert8.verify')}
+                </Link>
+              </div>
+            </div>
 
             {/* Certificate 5 - September 2025 */}
             <div className="bg-card rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-shadow max-w-xs">
