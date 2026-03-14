@@ -1,7 +1,7 @@
 # Pedro Longle Portfolio
 
 <div align="center">
-  <img src="/public/projects/portofolio/mockup.svg" alt="Portfolio Mockup" width="85%" />
+  <img src="/public/projects/portofolio/mockup.png" alt="Portfolio Mockup" width="85%" />
 </div>
 
 A modern, responsive portfolio website built with Next.js 15, React 19, and Tailwind CSS, showcasing my professional work, projects, and skills as a software engineer.
